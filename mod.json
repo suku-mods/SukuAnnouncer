@@ -1,0 +1,40 @@
+{
+  "id": "suku_announcer",
+  "name": "SukuAnnouncer",
+  "version": "0.1.0",
+  "author": "suku-mods",
+  "description": "Arena-shooter announcer for Sukusuku Racing!",
+  "main": "main.gd",
+  "enabled": true,
+  "loader": "0.1.0",
+  "settings": [
+    {
+      "key": "volume",
+      "label": "Announcer volume (dB)",
+      "type": "range",
+      "min": -30,
+      "max": 6,
+      "step": 1,
+      "default": 0,
+      "format": "%+d dB"
+    },
+    {
+      "key": "announce_ai",
+      "label": "Announce AI racers too",
+      "type": "bool",
+      "default": true
+    },
+    {
+      "key": "center_text",
+      "label": "Big announcement text",
+      "type": "bool",
+      "default": true
+    },
+    {
+      "key": "show_counter",
+      "label": "Streak counter above the speed",
+      "type": "bool",
+      "default": true
+    }
+  ]
+}
